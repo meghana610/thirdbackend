@@ -1,0 +1,27 @@
+{
+  "name": "todothirdproject",
+  "version": "1.0.0",
+  "description": "this is my thirdbackend project",
+  "main": "index.js",
+  "node":"modules",
+  "scripts": {
+    "start":"node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/meghana610/thirdbackend.git"
+  },
+  "keywords": [
+    "third",
+    "backend",
+    "project",
+    "git",
+    "github"
+  ],
+  "author": "Meghana",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/meghana610/thirdbackend/issues"
+  },
+  "homepage": "https://github.com/meghana610/thirdbackend#readme"
+}
